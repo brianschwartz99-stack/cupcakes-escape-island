@@ -1,0 +1,2 @@
+# Round System Contract
+Server authoritative state machine: LOBBY -> EXPLORE (120s) -> BUILD (240s) -> ESCAPE (180s) -> AWARDS (60s) -> RESET -> LOBBY. Transition with server timestamps, not client clocks. Each action validated against current phase. On reset: despawn rafts, resources, sharks and temporary votes; persist only allowed progress. Handle disconnects and underfilled lobby via configurable minimum player threshold for testing.

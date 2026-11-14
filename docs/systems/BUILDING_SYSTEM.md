@@ -1,0 +1,2 @@
+# Building System Contract
+Snap-grid and defined connection points; ghost preview on client, authoritative validation on server. Only team members place inside their team's build zone during allowed phases. Placement validates inventory item, connection graph, overlap, distance, size limits, rate limits and budget. Prevent floating unattached pieces. Support rotation and undo before launch. Record assembly graph for simulation and damage.

@@ -1,0 +1,2 @@
+# First Codex task
+Read AGENTS.md and all core docs. Implement **M0 only**: validate Rojo structure, add a minimal server-owned phase state skeleton, and create a client HUD that shows the current phase. Use explicit RemoteEvent schema and validation. Do not implement sharks or raft physics yet. Provide exact Roblox Studio manual verification steps and list what remains untested. Keep all game constants in src/shared/Config.luau.

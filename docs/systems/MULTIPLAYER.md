@@ -1,0 +1,2 @@
+# Multiplayer Contract
+8 player capacity; 4 teams of 2; server-owned team assignment, raft ownership and actions. Party matching optional post-MVP. Reconnects and quits: remaining teammate can operate raft alone; team stays in match. Client UI reflects authoritative state. All RemoteEvents/RemoteFunctions validated for type, payload size, rate, distance, phase, team, inventory and permissions. Keep expensive simulation bounded.

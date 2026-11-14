@@ -1,0 +1,2 @@
+# Shark AI Contract
+Server-driven finite state machine: PATROL -> SELECT_TARGET -> TELEGRAPH -> APPROACH -> BITE -> RECOVER. Target selection should avoid repeatedly punishing one team; telegraph is visible and audible; attack cooldown; damage bounded. Bite targets a raft component and may detach it based on durability/connection. Players can steer to evade. Instrument shark hit rate and unfair-loss complaints.
