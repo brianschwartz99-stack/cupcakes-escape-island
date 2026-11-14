@@ -1,0 +1,27 @@
+name: Gameplay feature
+description: Small, testable Roblox development task
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: Player story and expected outcome
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria and security validation
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test plan and device coverage
+    validations:
+      required: true
+  - type: textarea
+    id: excluded
+    attributes:
+      label: Out of scope

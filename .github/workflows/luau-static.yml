@@ -1,0 +1,27 @@
+name: Luau static checks
+on:
+  push:
+    paths:
+      - "src/**"
+      - "stylua.toml"
+      - "selene.toml"
+      - ".github/workflows/luau-static.yml"
+  pull_request:
+    paths:
+      - "src/**"
+      - "stylua.toml"
+      - "selene.toml"
+      - ".github/workflows/luau-static.yml"
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install StyLua and Selene
+        run: |
+          cargo install --locked stylua
+          cargo install --locked selene
+      - name: Check formatting
+        run: stylua --check src
+      - name: Lint Luau
+        run: selene src
